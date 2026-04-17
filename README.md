@@ -164,7 +164,7 @@ CI/CD pipeline integration
 
 👨‍💻 Author
 
-Niraj Kumar
+Abhimanyu Kumar
 Computer Science Student | MERN Stack Developer
 
 ⭐ Acknowledgement
@@ -172,7 +172,6 @@ Computer Science Student | MERN Stack Developer
 This project was built with a strong focus on concept clarity, backend logic, and real-world development practices, inspired by a detailed MERN stack tutorial.
 
 ```
-
 
 
 
